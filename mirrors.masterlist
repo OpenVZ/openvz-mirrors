@@ -1222,3 +1222,17 @@ IPv6: yes
 Comment: 1GB unmetered connection, updated hourly.
 Master-site: us.download.openvz.org
 State: Disabled
+
+Site: SOX.rs
+Type: Secondary
+OVZ-https: mirror1.sox.rs/openvz/
+OVZ-http: mirror1.sox.rs/openvz/
+OVZ-rsync: mirror1.sox.rs/openvz/
+Maintainer: Sasa Ristic - servers@sox.rs
+Country: rs
+Location: Belgrade Serbia
+Sponsor: Serbian Open eXchange
+IPv6: yes
+Comment: 40GBit/s unmetered connection, updated every 4 hours.
+Master-site: eu.download.openvz.org
+State: Enabled
